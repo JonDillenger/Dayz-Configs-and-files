@@ -1,0 +1,142 @@
+{
+    "m_Version": 12,
+    "DisplayName": "#STR_EXPANSION_MARKET_CATEGORY_CHIPS",
+    "Icon": "Deliver",
+    "Color": "FBFCFEFF",
+    "IsExchange": 0,
+    "InitStockPercent": 75.0,
+"Items": [
+            {
+                "ClassName": "MFP_Lays",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_LaysBBQ",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_LaysSV",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Funyuns",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Fritos",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Popcorn",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Takis",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Cheetos",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_CheetosFlaminHot",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Doritos",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_DoritosRanch",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_DoritosOrganic",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            }
+        ]
+    }

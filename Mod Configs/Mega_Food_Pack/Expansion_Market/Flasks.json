@@ -1,0 +1,131 @@
+{
+    "m_Version": 12,
+    "DisplayName": "#STR_EXPANSION_MARKET_CATEGORY_FLASKS",
+    "Icon": "Deliver",
+    "Color": "FBFCFEFF",
+    "IsExchange": 0,
+    "InitStockPercent": 75.0,
+  "Items": [
+            {
+                "ClassName": "MFP_HFlask_Base",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HFlask_Stickers",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HFlask_XMen",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HFlask_Royal",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HFlask_Carmine",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HFlask_Solar",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HFlask_Lime",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HFlask_Coral",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HFlask_Lavender",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HFlask_Slate",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HFlask_Midnight",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            }
+        ]
+    }

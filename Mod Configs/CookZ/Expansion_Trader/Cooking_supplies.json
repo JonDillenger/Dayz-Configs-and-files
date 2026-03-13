@@ -1,0 +1,43 @@
+{
+    "m_Version": 12,
+    "DisplayName": "Cooking Supplies",
+    "Icon": "Frying Pan",
+    "Color": "2f9900",
+    "IsExchange": 0,
+    "InitStockPercent": 75.0,
+    "Items": [
+         {
+            "ClassName": "CookZ_EmptyCan",
+            "MaxPriceThreshold": 20,
+            "MinPriceThreshold": 10,
+            "SellPricePercent": -1.0,
+            "MaxStockThreshold": 100,
+            "MinStockThreshold": 1,
+            "QuantityPercent": -1,
+            "SpawnAttachments": [],
+            "Variants": []
+        },
+        {
+            "ClassName": "CookZ_EmptyBox",
+            "MaxPriceThreshold": 20,
+            "MinPriceThreshold": 10,
+            "SellPricePercent": -1.0,
+            "MaxStockThreshold": 100,
+            "MinStockThreshold": 1,
+            "QuantityPercent": -1,
+            "SpawnAttachments": [],
+            "Variants": []
+        },
+        {
+            "ClassName": "CookZ_Cookbook_Item",
+            "MaxPriceThreshold": 350,
+            "MinPriceThreshold": 100,
+            "SellPricePercent": -1.0,
+            "MaxStockThreshold": 100,
+            "MinStockThreshold": 1,
+            "QuantityPercent": -1,
+            "SpawnAttachments": [],
+            "Variants": []
+        }
+    ]
+}

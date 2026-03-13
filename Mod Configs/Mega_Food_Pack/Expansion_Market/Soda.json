@@ -1,0 +1,252 @@
+{
+    "m_Version": 12,
+    "DisplayName": "#STR_EXPANSION_MARKET_CATEGORY_SODA",
+    "Icon": "Deliver",
+    "Color": "FBFCFEFF",
+    "IsExchange": 0,
+    "InitStockPercent": 75.0,
+  "Items": [
+            {
+                "ClassName": "MFP_ClassicCoke",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_CokeZero",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Pepsi",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_PepsiMax",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_MtnDew",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_CodeRed",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_LiveWire",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_BajaBlast",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_DrPepper",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Starry",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_OrangeSoda",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_RootBeer",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_V8Juice",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Faygo1",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Faygo2",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_NitroBrew",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_MonsterEnergy",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Water1",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Water2",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_AimSodaLime",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_AimSodaOrange",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_AimSodaApple",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            }
+        ]
+    }

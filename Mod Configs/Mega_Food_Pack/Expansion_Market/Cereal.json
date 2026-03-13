@@ -1,0 +1,109 @@
+{
+    "m_Version": 12,
+    "DisplayName": "#STR_EXPANSION_MARKET_CATEGORY_CEREAL",
+    "Icon": "Deliver",
+    "Color": "FBFCFEFF",
+    "IsExchange": 0,
+    "InitStockPercent": 75.0,
+ "Items": [
+            {
+                "ClassName": "MFP_CrunchBerries",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_Cheerios",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_FruityPebbles",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_CocoaPebbles",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_CookieCrisp",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_AppleJacks",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_ReesesPuffs",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_CinnamonLife",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            },
+            {
+                "ClassName": "MFP_HoneyBunches",
+                "MaxPriceThreshold": 30,
+                "MinPriceThreshold": 15,
+                "SellPricePercent": -1.0,
+                "MaxStockThreshold": 100,
+                "MinStockThreshold": 1,
+                "QuantityPercent": -1,
+                "SpawnAttachments": [],
+                "Variants": []
+            }
+        ]
+    }

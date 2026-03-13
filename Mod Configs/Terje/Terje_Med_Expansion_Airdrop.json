@@ -1,0 +1,1062 @@
+{
+    "Name": "TerjePillsCharcoalTablets",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsPainkillerTablets",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsTetracyclineAntibiotics",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeExpressTestAgents",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeExpressTestVirusZPack",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeExpressTestSepsisPack",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeExpressTestRabiesPack",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeStethoscope",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeSleepingBag_Blue",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeSleepingBag_Woodland",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeHeadgearPsiHelm",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeImprovisedSyringeEmpty",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePlaster",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeDrinkMadBull",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeDrinkGang",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeDrinkYaguar",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeDrinkPrayboy",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeDrink6Energy",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsAnalgin",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsNimesulid",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsParacetamol",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsIbuprofen",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsNurofen",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsAmoxiclav",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsPiperacylin",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsAmibaktam",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsPolisorb",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsMesalazin",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsFtalazol",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsNoopept",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsVikasol",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsIrovit",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsAgteminol",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsVenlafaxine",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsRombiopental",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleKetarol",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleFlemoclav",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleImipenem",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleMorphine",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleGexobarbital",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleKetamin",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleHeptral",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleMetoclopramid",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleActaparoxetine",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleAmitriptyline",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleRifampicyne",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleZivirol",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorPromidol",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorTopoizomeraza",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorErytromixelin",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorStomaproxidal",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorRabinucoline",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorAmfitalicyne",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorReanimatal",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsPotassiumCyanide",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsArsenic",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsIversan",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpoulePotassiumCyanide",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleArsenic",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleBeladonna",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleStrychnine",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleKonyin",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeSalveFinalgon",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeSalveCapsicum",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeSalveViprosal",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsMagnesiumSulfate",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsAdepress",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleAlcohol",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleAmoxivan",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleNovacaine",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleNeirox",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleErythropoetin",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleAdrenalin",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleMetralindole",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleVaxicam",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleZerivax",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleRabivax",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleRabinoline",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleNeirocetal",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorZivirol",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorAmoxiclav",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorNeirox",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorErythropoietin",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorNovichek",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeInjectorPropital",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeFirstAidKitAdvance_Black",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeFirstAidKitAdvance_Brown",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeFirstAidKitAdvance_Green",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeFirstAidKitAdvance_Camo",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeFirstAidKitIndividual_Black",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeFirstAidKitIndividual_Brown",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeFirstAidKitIndividual_Green",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeFirstAidKitIndividual_Camo",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeFirstAidKitMedium",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeFirstAidKitLarge",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeSyringeNew",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeSyringeEmpty",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBandageHemostatic",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeSurgicalKit",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeSurgicalTool_White",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeSurgicalTool_Ceramic",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "Defibrillator",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsB190",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsPotassiumIodide",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsHexacyanoferrate",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjePillsMexamine",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpoulePentacin",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeAmpouleCarboxyme",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBookImmunity1",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBookImmunity2",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBookImmunity3",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBookImmunity4",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBookImmunity5",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBookMedicine1",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBookMedicine2",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBookMedicine3",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBookMedicine4",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
+{
+    "Name": "TerjeBookMedicine5",
+    "Chance": 0.1,
+    "Attachments": [],
+    "QuantityPercent": -1.0,
+    "Max": -1,
+    "Min": 0,
+    "Variants": []
+},
